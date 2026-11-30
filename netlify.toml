@@ -1,0 +1,11 @@
+[build]
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+[functions.extract]
+  timeout = 60
+
+[build.environment]
+  NODE_VERSION = "20"
