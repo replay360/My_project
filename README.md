@@ -2,6 +2,8 @@
 
 Deploy this repository in Netlify. Keep Base directory blank. Build command can stay blank. Publish directory is `public`. Functions directory is `netlify/functions`.
 
+Netlify publishes the checked-in `public/index.html` directly, so no build command is needed to create the publish directory.
+
 API example:
 `/.netlify/functions/extract?title=The%20Odyssey&year=2026`
 
