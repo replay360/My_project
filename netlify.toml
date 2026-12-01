@@ -1,0 +1,12 @@
+[build]
+  publish = "public"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+  # Keep these packages external: @sparticuz/chromium resolves its Brotli
+  # binary files relative to its installed package directory.
+  external_node_modules = ["playwright-core", "@sparticuz/chromium"]
+
+[build.environment]
+  NODE_VERSION = "20"
